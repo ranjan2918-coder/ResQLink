@@ -1,0 +1,17 @@
+# Dependencies & Build
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Python / Backend
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.db
+.env
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db

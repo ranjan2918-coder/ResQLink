@@ -1,0 +1,21 @@
+{
+  "analyzed_at": "2026-12-18T04:51:59.742372+00:00",
+  "readiness_status": "NO_DATA",
+  "total_actual_recordings": 0,
+  "validated_recordings": 0,
+  "rejected_recordings": 0,
+  "test_fixtures_excluded": 0,
+  "metadata_files": 0,
+  "participant_count": 0,
+  "vehicle_count": 0,
+  "device_count": 0,
+  "covered_scenarios": [],
+  "missing_scenarios": [
+    "stationary",
+    "normal_urban_driving",
+    "acceleration_braking",
+    "cornering",
+    "stop_and_go_traffic",
+    "road_impacts_speed_breakers"
+  ]
+}
