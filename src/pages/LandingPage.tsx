@@ -541,7 +541,7 @@ export const LandingPage: React.FC = () => {
           <div className="space-y-2">
             <div className="flex items-center gap-2 font-bold text-sm text-[#0F2942]">
               <ShieldCheck className="w-4 h-4" />
-              ResQNet
+              ResQLink
             </div>
             <p>{t('tagline')}</p>
           </div>
@@ -586,7 +586,7 @@ export const LandingPage: React.FC = () => {
               {language === 'en' ? 'Switch to தமிழ்' : 'Switch to English'}
             </button>
             <p className="text-[11px] text-amber-800">{t('demoNotice')}</p>
-            <p className="text-[11px] text-slate-400">© 2026 ResQNet Prototype</p>
+            <p className="text-[11px] text-slate-400">© 2026 ResQLink Prototype</p>
           </div>
         </div>
       </footer>

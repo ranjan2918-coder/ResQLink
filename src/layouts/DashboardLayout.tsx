@@ -107,7 +107,7 @@ export const DashboardLayout: React.FC = () => {
             </div>
             {!collapsed && (
               <div className="leading-tight">
-                <div className="text-sm font-bold tracking-tight text-[#0F2942]">ResQNet</div>
+                <div className="text-sm font-bold tracking-tight text-[#0F2942]">ResQLink</div>
                 <div className="text-[10px] font-medium text-slate-500 uppercase tracking-wider">
                   Command Center
                 </div>
@@ -215,7 +215,7 @@ export const DashboardLayout: React.FC = () => {
             </button>
             <div className="min-w-0">
               <div className="flex items-center gap-1.5 text-xs text-slate-500">
-                <span>ResQNet</span>
+                <span>ResQLink</span>
                 <span>/</span>
                 <span className="text-slate-700 font-medium truncate">{currentNav.label}</span>
               </div>

@@ -2,7 +2,7 @@ export type Language = 'en' | 'ta';
 
 export const TRANSLATIONS: Record<Language, Record<string, string>> = {
   en: {
-    brand: 'ResQNet',
+    brand: 'ResQLink',
     tagline: 'Smart Crash Detection & Emergency Response Coordination',
     demoNotice: 'DEMO ENVIRONMENT — Not connected to real emergency services.',
     signIn: 'Sign In',
@@ -41,7 +41,7 @@ export const TRANSLATIONS: Record<Language, Record<string, string>> = {
     confirmHandover: 'Patient Handover Complete',
   },
   ta: {
-    brand: 'ResQNet',
+    brand: 'ResQLink',
     tagline: 'ஸ்மார்ட் விபத்து கண்டறிதல் மற்றும் அவசர உதவி ஒருங்கிணைப்பு',
     demoNotice: 'சோதனை தளம் — உண்மையான அவசர சேவைகளுடன் இணைக்கப்படவில்லை.',
     signIn: 'உள்நுழைய',
